@@ -1,2 +1,28 @@
-# bilibili-downloader
-An open-source Bilibili video downloader. Currently, without login verification support, it only enables downloading 480P videos accessible without logging in. Features basic video storage and simple file directory management. Code contributions are welcome to implement full login functionality and higher-quality downloads.
+# bilibili-480p-no-login-downloader
+
+一个开源的B站视频下载工具，无需登录即可下载公开可访问的480P分辨率视频。
+
+## 功能特点
+- 免登录使用：无需B站账号，直接下载公开视频
+- 基础下载：支持解析单个视频URL并保存为480P MP4格式
+- 自动整理：下载文件按「视频ID-标题」命名，避免重复
+- 跨平台：基于[编程语言，如Python]开发，支持Windows/macOS/Linux
+
+## 限制说明
+⚠️ 当前版本因未实现登录验证，仅支持：
+- 未登录状态下可观看的公开视频
+- 最高480P分辨率（受B站未登录权限限制）
+- 单视频下载（批量下载功能开发中）
+
+## 使用方法
+还没完善
+1. 安装依赖：`pip install -r requirements.txt`
+2. 运行命令：`python main.py [视频URL]`
+3. 视频将保存至`downloads/`目录下
+
+## 后续计划
+- 实现登录功能以支持更高分辨率（1080P/4K）
+- 开发批量下载与字幕提取功能
+- 优化视频解析速度与错误处理
+
+欢迎提交PR参与开发！
